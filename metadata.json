@@ -1,0 +1,6 @@
+{
+  "name": "Breathe Hub",
+  "description": "Breathe Hub – המקום שלך לעצור דחפים, לנשום, להתחזק ולחזור לשליטה. סרטונים, משחקי מיקוד, יומן יומי, מפגשים וקהילה חמה.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
